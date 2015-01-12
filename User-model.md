@@ -1,6 +1,7 @@
 # User
 * Type
-  * 1 = Normal
+  * 0 = Normal
+  * 1 = GateKeeper
   * 2 = Admin
 
 * State
