@@ -8,5 +8,6 @@
 ```
 
 ## Point.state
-* state 0: approved
-* state 1: unapproved
+* 0 = approved
+* 1 = unapproved
+* 2 = spent
