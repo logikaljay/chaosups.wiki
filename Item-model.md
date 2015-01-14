@@ -12,3 +12,4 @@
 * state 0: approved
 * state 1: unapproved
 * state 2: won
+* state 3: sent
